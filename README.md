@@ -1,50 +1,92 @@
-# Welcome to your Expo app 👋
+# 📱 iOS Calculator Clone (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A fully functional and visually accurate clone of the **iPhone Calculator**, built with **React Native** as part of **Fernando Herrera’s React Native course**.  
+This project replicates the original iOS calculator’s interface, animations, and logic — and it works **exactly the same on both iOS and Android**.
 
-## Get started
+![App Demo](pantallas.gif)
 
-1. Install dependencies
+---
+
+## 🚀 Features
+
+- 🎨 Pixel-perfect iPhone calculator design (dark theme)
+- ➕ Basic math operations: addition, subtraction, multiplication, division
+- 🔢 Supports decimal values and sign changes
+- 📱 Fully compatible with **iOS and Android**
+- 🎧 Haptic feedback when pressing buttons
+- 🧩 Clean architecture with reusable components
+- 💡 Business logic separated via custom hooks
+
+---
+
+## 🧱 Tech Stack
+
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Expo Haptics](https://docs.expo.dev/versions/latest/sdk/haptics/)
+- Styling with `StyleSheet` and global constants
+
+---
+
+## ⚙️ Installation & Running
+
+1. Clone the repository
+
+2. Navigate into the project folder
+
+3. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Start the app with Expo:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+5. Scan the QR code using **Expo Go** (on iOS or Android) or run it on an emulator.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🎯 Project Goal
 
-## Get a fresh project
+This project was built to strengthen fundamental **React Native** concepts, including:
 
-When you're ready, run:
+- State management with custom hooks
+- Component composition and reusability
+- Working with native Expo modules (Haptics, Layouts, etc.)
+- Recreating native UI and animations with attention to detail
 
-```bash
-npm run reset-project
+---
+
+## 🧠 Key Learnings
+
+- How to separate UI and business logic effectively
+- Implementing cross-platform haptic feedback
+- Understanding render cycles and performance optimization
+- Writing maintainable, reusable UI components
+
+---
+
+## 👨‍💻 Author
+
+**Juan Stillo**
+Developed as part of **Fernando Herrera’s “React Native: Build Native Apps for iOS and Android” course.**
+📎 [LinkedIn](https://www.linkedin.com/in/juan-stillo)
+
+---
+
+## 📄 License
+
+This project is released under the MIT License — feel free to use, modify, and share it.
+
+---
+
+✨ _"Learning to build, one app at a time."_
+
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```
